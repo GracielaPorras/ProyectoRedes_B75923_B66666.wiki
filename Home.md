@@ -10,3 +10,5 @@ Para el primer entregable del proyecto se va a programar un servidor y un client
 Por el lado del cliente, a través de la interfaz debe iniciar sesión con nombre y contraseña para poder acceder y/o enviar archivos a la carpeta asociada a este, la cual fue creada anteriormente en el servidor.
 
 ### Objetivos
+
+http://acodigo.blogspot.com/2017/06/jfilechooser-java-swing.html
