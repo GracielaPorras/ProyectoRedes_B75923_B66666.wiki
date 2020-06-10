@@ -12,3 +12,4 @@ Por el lado del cliente, a través de la interfaz debe iniciar sesión con nombr
 ### Objetivos
 
 http://acodigo.blogspot.com/2017/06/jfilechooser-java-swing.html
+http://www.chuidiang.org/java/sockets/fichero_socket/fichero_socket.php
