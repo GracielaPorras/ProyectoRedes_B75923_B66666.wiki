@@ -1,6 +1,5 @@
 1. Si es un usuario nuevo, debe registrarse en la ventana del servidor, con nombre y contraseña.
 
-![](https://d500.epimg.net/cincodias/imagenes/2018/11/13/lifestyle/1542113135_776401_1542116070_noticia_normal.jpg)
 
 2. Una vez registrado podrá iniciar sesión a través de la ventana del cliente, con su respectivo nombre y contraseña.
 
