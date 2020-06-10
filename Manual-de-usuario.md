@@ -1,5 +1,6 @@
 1. Si es un usuario nuevo, debe registrarse en la ventana del servidor, con nombre y contraseña.
 
+![Anotación 2020-06-10 031054](https://user-images.githubusercontent.com/43789304/84251932-40c5a880-aacb-11ea-93fa-3f23e3117c16.png)
 
 2. Una vez registrado podrá iniciar sesión a través de la ventana del cliente, con su respectivo nombre y contraseña.
 
