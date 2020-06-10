@@ -1,4 +1,4 @@
-1. Si es un usuario nuevo, debe registrarse en la ventana del servidor, con nombre y contraseña.
+![](C:\Users\Graciela Porras\Desktop\U\Anotación 2020-06-10 031054.png)1. Si es un usuario nuevo, debe registrarse en la ventana del servidor, con nombre y contraseña.
 
 https://drive.google.com/file/d/14On88HEkTvEUaYmQXIOG2MKpbsr_ZyLL/view?usp=sharing
 
