@@ -7,7 +7,7 @@
 # US 4
 ## Crear la conexion con base de datos mysql para almacenar de una forma mas segura los datos de los clientes.
 # US 5
-## ![asd](C:\Users\ronal\Pictures\Feedback)
+## ![asd](C:\Users\ronal\Pictures\Feedback\Capture001)
 # US 6
 ##
 # US 7
