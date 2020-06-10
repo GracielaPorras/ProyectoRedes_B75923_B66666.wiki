@@ -1,6 +1,6 @@
 1. Si es un usuario nuevo, debe registrarse en la ventana del servidor, con nombre y contraseña.
 
-![](https://docs.google.com/drawings/d/1z9iivm0Ul8M4x-j56fABXtiCKaL5_wNlcxLKNtbkThI/edit?usp=sharing)
+https://drive.google.com/file/d/14On88HEkTvEUaYmQXIOG2MKpbsr_ZyLL/view?usp=sharing
 
 2. Una vez registrado podrá iniciar sesión a través de la ventana del cliente, con su respectivo nombre y contraseña.
 
