@@ -8,6 +8,7 @@
 ## Crear la conexion con base de datos mysql para almacenar de una forma mas segura los datos de los clientes.
 # US 5
 ## ![](https://imagenmix.net/wp-content/uploads/2016/09/imagenes-bonitas.jpg)
+![](https://drive.google.com/drive/u/0/my-drive/kfc.jpg)
 # US 6
 ##
 # US 7
