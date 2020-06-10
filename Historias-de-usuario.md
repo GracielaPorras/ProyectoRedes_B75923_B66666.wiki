@@ -7,7 +7,7 @@
 # US 4
 ## Crear la conexion con base de datos mysql para almacenar de una forma mas segura los datos de los clientes.
 # US 5
-## ![](https://imagenmix.net/wp-content/uploads/2016/09/imagenes-bonitas.jpg)
+## ![](file:///C:/Users/ronal/Downloads/kfc.jpg)
 ## ![](https://www.facebook.com/KFCCostaRica/photos/a.211274338909738/3056846891019121)
 # US 6
 ##
