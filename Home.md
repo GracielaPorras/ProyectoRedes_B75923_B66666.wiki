@@ -10,7 +10,8 @@ Para el primer entregable del proyecto se va a programar un servidor y un client
 Por el lado del cliente, a través de la interfaz debe iniciar sesión con nombre y contraseña para poder acceder y/o enviar archivos a la carpeta asociada a este, la cual fue creada anteriormente en el servidor.
 
 ### Objetivos
-
+1. Investigar sobre el protocolo FTP para un mayor conocimiento sobre la comunicación de datos por medio de la red.
+2. Elaborar la conexión Cliente con Servidor utilizando el protocolo FTP a través de sockets en java para el envío y recepción de archivos.
 
 ### Referencias Bibliográficas
 
