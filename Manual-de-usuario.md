@@ -17,7 +17,7 @@ Una vez registrado podrá iniciar sesión a través de la ventana del cliente, c
 
   **2.1** Dar "click" en el botón "Buscar"
 
-![cliente2](https://user-images.githubusercontent.com/43789304/84304099-41832c80-ab15-11ea-863e-e6fdaa75ecc9.png)
+![c1](https://user-images.githubusercontent.com/43789304/84343145-9601c880-ab64-11ea-8405-9c1cc9841065.png)
 
 
 
@@ -31,7 +31,7 @@ Una vez registrado podrá iniciar sesión a través de la ventana del cliente, c
 
  **2.3** Para finaliza con este proceso, seleccione el botón "Enviar" y el servidor guardará el archivo en la carpeta vinculada a su usuario.
 
-![cliente4](https://user-images.githubusercontent.com/43789304/84304756-3da3da00-ab16-11ea-88ea-4cc6f3d97720.png)
+![c2](https://user-images.githubusercontent.com/43789304/84343259-e11bdb80-ab64-11ea-9bbb-b2249adc1181.png)
 
 
 ## 3. Hacer solicitud de un archivo guardado en el servidor.
@@ -41,7 +41,7 @@ Una vez registrado podrá iniciar sesión a través de la ventana del cliente, c
 **3.1** En la parte superior izquierda de la ventana, se mostrarán sus archivos guardados. Debe seleccionar la fila del archivo que desea obtener 
 
 
-![cliente5](https://user-images.githubusercontent.com/43789304/84306215-6b8a1e00-ab18-11ea-89e8-789266930594.png)
+![c3](https://user-images.githubusercontent.com/43789304/84343370-38ba4700-ab65-11ea-9ada-96a3b01d9342.png)
 
 
 
@@ -49,6 +49,6 @@ Una vez registrado podrá iniciar sesión a través de la ventana del cliente, c
 **3.2** Una vez seleccionado el archivo dar "click" en el botón "Pedir archivo" para que el servidor le brinde el archivo solicitado.
 
 
-![cliente5](https://user-images.githubusercontent.com/43789304/84306616-f2d79180-ab18-11ea-946e-6c98e665a108.png)
+![c3](https://user-images.githubusercontent.com/43789304/84343462-7dde7900-ab65-11ea-8f7c-d203aa7526c0.png)
 
 
