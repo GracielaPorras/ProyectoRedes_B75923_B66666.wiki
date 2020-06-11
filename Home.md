@@ -11,5 +11,10 @@ Por el lado del cliente, a través de la interfaz debe iniciar sesión con nombr
 
 ### Objetivos
 
-http://acodigo.blogspot.com/2017/06/jfilechooser-java-swing.html
+
+### Referencias Bibliográficas
+
+Anónimo.(17 junio del 2017). JFileChooser Java Swing [Mensaje en un blog]. Recuperado de: http://acodigo.blogspot.com/2017/06/jfilechooser-java-swing.html
+
+Anónimo.(s.f).Pasar un fichero por socket en java [Mensaje en un blog]. Recuperado de:
 http://www.chuidiang.org/java/sockets/fichero_socket/fichero_socket.php
