@@ -6,14 +6,15 @@
 # US 3
 ## Como desarrollador quiero crear conexión FTP para tener comunicación entre cliente y servidor.
 # US 4
-## Crear la conexion con base de datos mysql para almacenar de una forma mas segura los datos de los clientes.
+## Como desarrollador se desea crear la conexión con base de datos mysql para almacenar de una forma mas segura los datos de los clientes.
 # US 5
-## El usuario puede enviar un archivo hasta el servidor para que este sea guardado.
+## Como usuarios se quiere poder enviar un archivo hasta el servidor para que este sea guardado en la carpeta respectiva del cliente que se encuentra en el servidor.
 # US 6
-## El usuario puede solicitar un archivo desde mi repositorio que está en el servidor y que este sea enviado al usuario.
+## Como usuario se requiere poder solicitar un archivo desde mi repositorio que está en el servidor para obtener la información del archivo solicitado.
 # US 7
-## Al cliente se le visualizará una tabla donde podrá ver todos sus archivos guardados en el servidor y poder solicitar alguno de ellos.
+## Como desarrollador se va a implementar una tabla en la interfaz del cliente para que este pueda visualizar todos sus archivos guardados en el servidor y poder solicitar alguno de ellos.
 # US 8
-## El administrador automaticamente creará el repositorio para cada uno de los usuarios registrados.
+## Como administrador se va a crear de manera automática el repositorio para cada uno de los usuarios registrados pueda guardar sus archivos.
 # US 9
+## Como usuario se quiere que este pueda cerrar su sesión cuando lo desee, para proteger sus archivos.
 ## El usuario puede cerrar la sesión cuando lo desee.
