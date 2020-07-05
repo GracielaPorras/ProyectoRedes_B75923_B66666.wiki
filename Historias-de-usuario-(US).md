@@ -1,5 +1,5 @@
 # US 1
-## El administrar puede registrar los usuarios y así crear su repositorio.
+## Como administrar quiero poder registrar los usuarios para generar el repositorio de cada uno de los clientes en el servidor.
 # US 2
 ## El usuario puede iniciar sesión desde la parte de cliente ingresando su usuario y contraseña almacenas de manera segura a nivel de base datos.
 # US 3
